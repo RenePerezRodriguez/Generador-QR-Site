@@ -1,0 +1,140 @@
+{
+    "common": {
+        "title": "GeneradorQR.site",
+        "description": "Create and customize your QR codes for free",
+        "generate": "Generate",
+        "scan": "Scan",
+        "download": "Download",
+        "print": "Print",
+        "save": "Save",
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "loading": "Loading...",
+        "footer": {
+            "rights": "All rights reserved.",
+            "developed_by": "Designed and Developed by"
+        }
+    },
+    "tabs": {
+        "content": "Content",
+        "style": "Style",
+        "frames": "Frames",
+        "colors": "Colors",
+        "logo": "Logo",
+        "options": "Options",
+        "my_designs": "My Designs"
+    },
+    "content": {
+        "url_text": "URL or Text",
+        "placeholder": "https://example.com or free text",
+        "wifi_ssid": "Network Name (SSID)",
+        "wifi_password": "Password",
+        "wifi_encryption": "Encryption",
+        "vcard_name": "Full Name",
+        "vcard_phone": "Phone",
+        "vcard_email": "Email",
+        "vcard_org": "Organization",
+        "vcard_title": "Job Title"
+    },
+    "style": {
+        "dots_style": "Dots Style",
+        "corners_square": "Corners (Square)",
+        "corners_dot": "Corners (Dot)",
+        "background": "Background",
+        "frame_color": "Frame Color",
+        "frame_text": "Frame Text",
+        "frame_text_placeholder": "Type something...",
+        "gradient_type": "Gradient Type",
+        "linear": "Linear",
+        "radial": "Radial",
+        "single_color": "Solid Color",
+        "gradient": "Gradient"
+    },
+    "print": {
+        "title": "Print Templates",
+        "description": "Choose a format to generate a print-ready PDF.",
+        "business_cards": "Business Cards",
+        "flyer": "Flyer A4",
+        "stickers": "Stickers",
+        "generate_pdf": "Download PDF"
+    },
+    "my_designs": {
+        "save_title": "Save Design",
+        "save_prompt": "Name for this style:",
+        "saved_success": "Style saved successfully",
+        "load_confirm": "Load style \"{name}\"? Current changes will be lost.",
+        "delete_confirm": "Delete this saved style?",
+        "empty": "No saved designs"
+    },
+    "preview": {
+        "scan_me": "Scan Me",
+        "admit_one": "ADMIT ONE",
+        "vip_access": "VIP ACCESS",
+        "system_link": "SYSTEM_LINK",
+        "memories": "Memories",
+        "special_gift": "Special Gift",
+        "premium": "Premium",
+        "event": "EVENT",
+        "share": "Share",
+        "ec_level": "Error Correction",
+        "ec_low": "Low (7%)",
+        "ec_medium": "Medium (15%)",
+        "ec_quartile": "Quartile (25%)",
+        "ec_high": "High (30%)"
+    },
+    "controls": {
+        "tabs": {
+            "content": "Content",
+            "templates": "Templates",
+            "frames": "Frames",
+            "style": "Style",
+            "logo": "Logo",
+            "history": "History"
+        },
+        "frame_text": "Frame Text",
+        "frame_text_placeholder": "Type your text here...",
+        "font": "Font",
+        "font_options": {
+            "sans": "Sans Serif (Modern)",
+            "serif": "Serif (Elegant)",
+            "mono": "Mono (Technical)",
+            "cursive": "Cursive (Handwritten)",
+            "fantasy": "Fantasy (Decorative)"
+        },
+        "choose_frame": "Choose a frame",
+        "reset_design": "Reset Design"
+    },
+    "scanner": {
+        "paused": "Scanner Paused",
+        "result": "Result:",
+        "copy": "Copy",
+        "open": "Open",
+        "scan_another": "Scan another",
+        "camera_permission": "Camera Permission",
+        "camera_description": "We need access to your camera to scan QR codes.",
+        "start_camera": "Start Camera",
+        "success_scan": "Code scanned successfully!",
+        "no_camera": "No cameras found",
+        "camera_error": "Error accessing camera",
+        "copied": "Copied to clipboard"
+    },
+    "history": {
+        "empty": "No recent history",
+        "recent": "Recent",
+        "clear": "Clear",
+        "delete_all": "Clear All",
+        "generated": "Generated",
+        "scanned": "Scanned",
+        "no_data": "No data"
+    },
+    "legal": {
+        "privacy_policy": "Privacy Policy",
+        "terms_of_service": "Terms of Service",
+        "privacy_title": "Privacy Policy",
+        "terms_title": "Terms of Service",
+        "last_updated": "Last updated: {date}",
+        "privacy_intro": "At GeneradorQR.site, accessible from https://generadorqr.site, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by GeneradorQR.site and how we use it.",
+        "terms_intro": "Welcome to GeneradorQR.site. These terms and conditions outline the rules and regulations for the use of GeneradorQR.site's Website.",
+        "local_storage_note": "Note: This application works primarily client-side. Your QR code data is stored locally in your browser and is not sent to our servers unless explicitly required for certain features."
+    }
+}

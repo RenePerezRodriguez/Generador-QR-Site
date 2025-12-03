@@ -1,0 +1,140 @@
+{
+    "common": {
+        "title": "GeneradorQR.site",
+        "description": "Crea y personaliza tus códigos QR gratis",
+        "generate": "Generar",
+        "scan": "Escanear",
+        "download": "Descargar",
+        "print": "Imprimir",
+        "save": "Guardar",
+        "delete": "Eliminar",
+        "cancel": "Cancelar",
+        "loading": "Cargando...",
+        "footer": {
+            "rights": "Todos los derechos reservados.",
+            "developed_by": "Diseñado y Desarrollado por"
+        }
+    },
+    "tabs": {
+        "content": "Contenido",
+        "style": "Estilo",
+        "frames": "Marcos",
+        "colors": "Colores",
+        "logo": "Logo",
+        "options": "Opciones",
+        "my_designs": "Mis Diseños"
+    },
+    "content": {
+        "url_text": "URL o Texto",
+        "placeholder": "https://ejemplo.com o texto libre",
+        "wifi_ssid": "Nombre de la Red (SSID)",
+        "wifi_password": "Contraseña",
+        "wifi_encryption": "Encriptación",
+        "vcard_name": "Nombre Completo",
+        "vcard_phone": "Teléfono",
+        "vcard_email": "Email",
+        "vcard_org": "Organización",
+        "vcard_title": "Cargo"
+    },
+    "style": {
+        "dots_style": "Estilo de Puntos",
+        "corners_square": "Esquinas (Cuadrado)",
+        "corners_dot": "Esquinas (Punto)",
+        "background": "Fondo",
+        "frame_color": "Color del Marco",
+        "frame_text": "Texto del Marco",
+        "frame_text_placeholder": "Escribe algo...",
+        "gradient_type": "Tipo de Gradiente",
+        "linear": "Lineal",
+        "radial": "Radial",
+        "single_color": "Color Sólido",
+        "gradient": "Gradiente"
+    },
+    "print": {
+        "title": "Plantillas de Impresión",
+        "description": "Elige un formato para generar un PDF listo para imprimir.",
+        "business_cards": "Tarjetas",
+        "flyer": "Flyer A4",
+        "stickers": "Stickers",
+        "generate_pdf": "Descargar PDF"
+    },
+    "my_designs": {
+        "save_title": "Guardar Diseño",
+        "save_prompt": "Nombre para este estilo:",
+        "saved_success": "Estilo guardado correctamente",
+        "load_confirm": "¿Cargar estilo \"{name}\"? Se perderán los cambios actuales.",
+        "delete_confirm": "¿Eliminar este estilo guardado?",
+        "empty": "No hay diseños guardados"
+    },
+    "preview": {
+        "scan_me": "Escanéame",
+        "admit_one": "ADMIT ONE",
+        "vip_access": "ACCESO VIP",
+        "system_link": "SYSTEM_LINK",
+        "memories": "Recuerdos",
+        "special_gift": "Regalo Especial",
+        "premium": "Premium",
+        "event": "EVENTO",
+        "share": "Compartir",
+        "ec_level": "Nivel de Corrección",
+        "ec_low": "Bajo (7%)",
+        "ec_medium": "Medio (15%)",
+        "ec_quartile": "Alto (25%)",
+        "ec_high": "Máximo (30%)"
+    },
+    "controls": {
+        "tabs": {
+            "content": "Contenido",
+            "templates": "Plantillas",
+            "frames": "Marcos",
+            "style": "Estilo",
+            "logo": "Logo",
+            "history": "Historial"
+        },
+        "frame_text": "Texto del Marco",
+        "frame_text_placeholder": "Escribe tu texto aquí...",
+        "font": "Fuente",
+        "font_options": {
+            "sans": "Sans Serif (Moderna)",
+            "serif": "Serif (Elegante)",
+            "mono": "Mono (Técnica)",
+            "cursive": "Cursiva (Manuscrita)",
+            "fantasy": "Fantasía (Decorativa)"
+        },
+        "choose_frame": "Elige un marco",
+        "reset_design": "Restablecer Diseño"
+    },
+    "scanner": {
+        "paused": "Escáner Pausado",
+        "result": "Resultado:",
+        "copy": "Copiar",
+        "open": "Abrir",
+        "scan_another": "Escanear otro",
+        "camera_permission": "Permiso de Cámara",
+        "camera_description": "Necesitamos acceso a tu cámara para escanear códigos QR.",
+        "start_camera": "Iniciar Cámara",
+        "success_scan": "¡Código escaneado con éxito!",
+        "no_camera": "No se encontraron cámaras",
+        "camera_error": "Error al acceder a la cámara",
+        "copied": "Copiado al portapapeles"
+    },
+    "history": {
+        "empty": "No hay historial reciente",
+        "recent": "Recientes",
+        "clear": "Borrar",
+        "delete_all": "Borrar Todo",
+        "generated": "Generados",
+        "scanned": "Escaneados",
+        "no_data": "Sin datos"
+    },
+    "legal": {
+        "privacy_policy": "Política de Privacidad",
+        "terms_of_service": "Términos de Servicio",
+        "privacy_title": "Política de Privacidad",
+        "terms_title": "Términos de Servicio",
+        "last_updated": "Última actualización: {date}",
+        "privacy_intro": "En GeneradorQR.site, accesible desde https://generadorqr.site, una de nuestras principales prioridades es la privacidad de nuestros visitantes. Este documento de Política de Privacidad contiene tipos de información que se recopila y registra por GeneradorQR.site y cómo la usamos.",
+        "terms_intro": "Bienvenido a GeneradorQR.site. Estos términos y condiciones describen las reglas y regulaciones para el uso del sitio web de GeneradorQR.site.",
+        "local_storage_note": "Nota: Esta aplicación funciona principalmente en el lado del cliente. Sus datos de códigos QR se almacenan localmente en su navegador y no se envían a nuestros servidores a menos que sea explícitamente necesario para ciertas funciones."
+    }
+}
